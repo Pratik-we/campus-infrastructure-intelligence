@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Campus Infrastructure Intelligence",
+    "slug": "campus-infrastructure-intelligence",
+    "version": "0.1.0",
+    "scheme": "campusintel",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}
